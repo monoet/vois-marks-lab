@@ -1,0 +1,10 @@
+{
+  "strategies": [
+    { "id": "simple_marks",       "label": "Simple Marks",        "description": "Baseline — apply, detonate, damage." },
+    { "id": "detonate_absorb",    "label": "Detonate / Absorb",   "description": "Detonate = damage. Absorb = resource." },
+    { "id": "recipe_combo",       "label": "Recipe Combos",       "description": "Explicit combos: Lunar+Psy=Dream Fracture." },
+    { "id": "emergent_state",     "label": "Emergent States",     "description": "Properties accumulate. Effects emerge." },
+    { "id": "enemy_reaction",     "label": "Enemy Reaction",      "description": "Enemies react to marks." },
+    { "id": "hybrid_experimental", "label": "Hybrid Experimental", "description": "Mix of recipes, emergent, and reactions." }
+  ]
+}

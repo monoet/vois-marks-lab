@@ -1,0 +1,10 @@
+{
+  "marks": [
+    { "type": "lunar",    "label": "Lunar",      "properties": ["delay", "memory", "echo"],       "color": "#7eb8da" },
+    { "type": "solar",    "label": "Solar",      "properties": ["pressure", "exposure", "burn"],  "color": "#f5c842" },
+    { "type": "psy",      "label": "Psy",        "properties": ["instability", "confusion"],       "color": "#c47eb8" },
+    { "type": "white_vein","label": "White Vein","properties": ["cleanse", "resonance"],           "color": "#e8e8e8" },
+    { "type": "forge",    "label": "Forge",      "properties": ["conversion", "hardening"],        "color": "#c87f3f" },
+    { "type": "nova",     "label": "Nova",       "properties": ["overload", "burst", "collapse"],  "color": "#ff6b4a" }
+  ]
+}
